@@ -11,3 +11,4 @@ venv/
 *.tfvars
 *.tfplan
 crash.log
+.venv/
